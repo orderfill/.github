@@ -23,6 +23,8 @@ OrderFill gives traders, quant teams and platforms one API to run their trading:
 
 There are SDKs for TypeScript, Python, Rust and OCaml, all built from one written contract, so an operation has the same name and behaves the same way in each. See [the SDK overview](https://docs.orderfill.trade/sdks/overview).
 
+- [orderfill-js](https://github.com/orderfill/orderfill-js): the TypeScript SDK, for Bun, Node 20+, browsers and Workers. `npm install @orderfill/sdk`
+- [orderfill-rust](https://github.com/orderfill/orderfill-rust): the Rust SDK, async on Tokio. `cargo add orderfill`
 - [orderfill-ocaml](https://github.com/orderfill/orderfill-ocaml): the OCaml SDK, on OCaml 5 and Eio.
 
 ## Help
